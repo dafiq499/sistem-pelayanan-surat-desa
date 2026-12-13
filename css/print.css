@@ -1,0 +1,328 @@
+/**
+ * css/print.css - Format Media Cetak Fisik Kertas A4 Standar Dinas
+ * Sistem Pelayanan Surat Desa Sindangjawa
+ */
+
+@media screen {
+  #print-area {
+    display: none !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 15mm 20mm 15mm 20mm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    font-family: 'Times New Roman', Times, Georgia, serif !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+
+  #app-header,
+  #app-navbar,
+  #app-main,
+  #app-footer,
+  .no-print,
+  .modal-overlay,
+  .toast-container,
+  button,
+  .btn,
+  .actions-cell,
+  input,
+  select,
+  textarea {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  #print-area {
+    display: block !important;
+    visibility: visible !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Struktur Naskah Dinas Cetak Resmi */
+  .surat-resmi {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    color: #000 !important;
+  }
+
+  .kop-surat {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative !important;
+    padding-bottom: 6px !important;
+    margin-bottom: 4px !important;
+    text-align: center !important;
+  }
+
+  .kop-logo {
+    position: absolute !important;
+    left: 10px !important;
+    top: 5px !important;
+    width: 75px !important;
+    height: 85px !important;
+    object-fit: contain !important;
+  }
+
+  .kop-teks {
+    width: 100% !important;
+    padding: 0 70px !important;
+    text-align: center !important;
+  }
+
+  .kop-instansi-1 {
+    font-size: 13pt !important;
+    font-weight: bold !important;
+    letter-spacing: 1.2px !important;
+    margin: 0 !important;
+    text-transform: uppercase !important;
+  }
+
+  .kop-instansi-2 {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    letter-spacing: 1.5px !important;
+    margin: 0 !important;
+    text-transform: uppercase !important;
+  }
+
+  .kop-instansi-3 {
+    font-size: 16pt !important;
+    font-weight: 800 !important;
+    letter-spacing: 2px !important;
+    margin: 2px 0 !important;
+    text-transform: uppercase !important;
+  }
+
+  .kop-alamat {
+    font-size: 8.5pt !important;
+    font-style: italic !important;
+    margin: 2px 0 0 0 !important;
+    line-height: 1.3 !important;
+  }
+
+  .kop-kontak {
+    font-size: 8pt !important;
+    margin: 0 !important;
+  }
+
+  .kop-garis {
+    border-top: 3px solid #000 !important;
+    border-bottom: 1px solid #000 !important;
+    height: 2px !important;
+    margin: 6px 0 16px 0 !important;
+    width: 100% !important;
+  }
+
+  .surat-judul-blok {
+    text-align: center !important;
+    margin-bottom: 16px !important;
+  }
+
+  .surat-judul {
+    font-size: 13pt !important;
+    font-weight: bold !important;
+    text-decoration: underline !important;
+    text-transform: uppercase !important;
+    margin: 0 0 2px 0 !important;
+    letter-spacing: 1px !important;
+  }
+
+  .surat-nomor {
+    font-size: 11pt !important;
+    font-weight: normal !important;
+    margin: 0 !important;
+  }
+
+  .surat-isi {
+    text-align: justify !important;
+    text-indent: 35px !important;
+    margin-bottom: 10px !important;
+    line-height: 1.5 !important;
+    font-size: 11pt !important;
+  }
+
+  .tabel-identitas {
+    width: 95% !important;
+    margin: 8px auto 12px 25px !important;
+    border-collapse: collapse !important;
+    font-size: 10.5pt !important;
+  }
+
+  .tabel-identitas td {
+    padding: 2.5px 4px !important;
+    vertical-align: top !important;
+    border: none !important;
+  }
+
+  .tabel-identitas td.label {
+    width: 220px !important;
+    white-space: nowrap !important;
+  }
+
+  .tabel-identitas td.titik-dua {
+    width: 15px !important;
+    text-align: center !important;
+  }
+
+  .tabel-identitas td.nilai {
+    font-weight: 500 !important;
+  }
+
+  .kotak-keterangan-surat {
+    background: #fbfbfb !important;
+    border: 1px dashed #999 !important;
+    padding: 8px 12px !important;
+    margin: 10px 0 14px 20px !important;
+    width: 92% !important;
+    font-size: 10.5pt !important;
+  }
+
+  .kotak-keterangan-surat .label-ket {
+    font-weight: bold !important;
+    margin-bottom: 3px !important;
+    display: block !important;
+  }
+
+  .surat-ttd-wrapper {
+    margin-top: 25px !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    width: 100% !important;
+    page-break-inside: avoid !important;
+  }
+
+  .surat-ttd-box {
+    width: 260px !important;
+    text-align: center !important;
+  }
+
+  .surat-ttd-titi-mangsa {
+    margin-bottom: 2px !important;
+    font-size: 11pt !important;
+  }
+
+  .surat-ttd-jabatan {
+    font-weight: bold !important;
+    font-size: 11pt !important;
+    margin-bottom: 60px !important;
+  }
+
+  .surat-ttd-nama {
+    font-weight: bold !important;
+    font-size: 11.5pt !important;
+    text-decoration: underline !important;
+    margin: 0 !important;
+    text-transform: uppercase !important;
+  }
+
+  .verifikasi-footer {
+    margin-top: 35px !important;
+    padding-top: 6px !important;
+    border-top: 0.5px solid #ccc !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    font-size: 8pt !important;
+    color: #444 !important;
+  }
+
+  .qr-mini {
+    width: 50px !important;
+    height: 50px !important;
+    border: 1px solid #ddd !important;
+  }
+
+  /* Struktur Cetak Laporan Rekapitulasi */
+  .laporan-cetak {
+    width: 100% !important;
+  }
+
+  .laporan-kop {
+    text-align: center !important;
+    border-bottom: 2.5px solid #000 !important;
+    padding-bottom: 8px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .laporan-judul {
+    font-size: 13pt !important;
+    font-weight: bold !important;
+    text-transform: uppercase !important;
+    margin: 0 0 4px 0 !important;
+  }
+
+  .laporan-subjudul {
+    font-size: 10pt !important;
+    margin: 0 !important;
+  }
+
+  .laporan-ringkasan-box {
+    margin-bottom: 16px !important;
+    padding: 6px 10px !important;
+    border: 1px solid #000 !important;
+    font-size: 9.5pt !important;
+    display: flex !important;
+    justify-content: space-around !important;
+  }
+
+  .laporan-tabel {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9pt !important;
+    margin-bottom: 16px !important;
+  }
+
+  .laporan-tabel th {
+    background-color: #f0f0f0 !important;
+    border: 1px solid #000 !important;
+    padding: 6px 4px !important;
+    text-align: center !important;
+    font-weight: bold !important;
+  }
+
+  .laporan-tabel td {
+    border: 1px solid #000 !important;
+    padding: 5px 4px !important;
+    vertical-align: top !important;
+  }
+
+  .laporan-ttd-wrapper {
+    margin-top: 20px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    page-break-inside: avoid !important;
+  }
+
+  .laporan-ttd-col {
+    width: 240px !important;
+    text-align: center !important;
+  }
+}

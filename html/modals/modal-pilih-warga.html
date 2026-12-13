@@ -1,0 +1,39 @@
+<!-- html/modals/modal-pilih-warga.html - Dialog Pemilihan Cepat Warga -->
+<div id="modal-pilih-warga" class="modal-overlay">
+  <div class="modal-dialog" style="max-width: 850px;">
+    <div class="modal-header">
+      <h3>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        Pilih Data Warga Pemohon
+      </h3>
+      <button type="button" class="btn-close-modal" onclick="closeModal('modal-pilih-warga')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="search-box-group" style="max-width: 100%; margin-bottom: 14px;">
+        <span class="search-icon-inside">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input type="text" id="search-modal-warga-input" placeholder="Cari NIK, Nama, atau Dusun warga..." oninput="renderModalPilihWarga()">
+      </div>
+
+      <div class="table-responsive" style="max-height: 400px;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>NIK</th>
+              <th>Nama Lengkap</th>
+              <th>L/P</th>
+              <th>Pekerjaan</th>
+              <th>Dusun / Alamat</th>
+              <th style="text-align: center;">Pilih</th>
+            </tr>
+          </thead>
+          <tbody id="table-modal-pilih-warga-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-secondary" onclick="closeModal('modal-pilih-warga')">Tutup</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,52 @@
+<!-- html/views/verifikasi.html - Verifikasi & Legalitas Surat -->
+<section id="view-verifikasi" class="view-section">
+  <div class="page-title-row">
+    <div class="page-title-box">
+      <h2>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        Verifikasi & Persetujuan Naskah Surat Dinas
+      </h2>
+      <p>Hak Akses Kepala Desa (H. Toto Kusmanta) & Sekretaris Desa (Andi S Robani) untuk melegalisasi draf surat</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-body">
+      <div class="toolbar-row">
+        <div class="search-box-group">
+          <span class="search-icon-inside">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input type="text" id="search-verifikasi-input" placeholder="Cari nomor surat / nama pemohon..." oninput="renderTableVerifikasi()">
+        </div>
+
+        <div class="filter-group">
+          <select id="filter-verifikasi-status" onchange="renderTableVerifikasi()">
+            <option value="draft" selected>Status: Draf Menunggu Verifikasi</option>
+            <option value="">Semua Status Naskah</option>
+            <option value="disetujui">Hanya Disetujui</option>
+            <option value="ditolak">Hanya Ditolak</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Tanggal Pengajuan</th>
+              <th>Nomor Surat</th>
+              <th>Jenis Surat</th>
+              <th>Nama Pemohon & NIK</th>
+              <th>Petugas Pembuat</th>
+              <th>Status</th>
+              <th style="text-align: center;">Tindakan Verifikasi</th>
+            </tr>
+          </thead>
+          <tbody id="table-verifikasi-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>

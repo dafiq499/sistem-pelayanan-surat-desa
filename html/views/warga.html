@@ -1,0 +1,58 @@
+<!-- html/views/warga.html - Master Data Kependudukan -->
+<section id="view-warga" class="view-section">
+  <div class="page-title-row">
+    <div class="page-title-box">
+      <h2>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Master Data Kependudukan Desa Sindangjawa
+      </h2>
+      <p>Basis data warga pemohon untuk integrasi autofill penerbitan surat dinas</p>
+    </div>
+    <button class="btn btn-primary" onclick="openModalTambahWarga()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      Tambah Warga Baru
+    </button>
+  </div>
+
+  <div class="card">
+    <div class="card-body">
+      <div class="toolbar-row">
+        <div class="search-box-group">
+          <span class="search-icon-inside">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input type="text" id="search-warga-input" placeholder="Cari berdasarkan NIK / Nama Warga..." oninput="renderTableWarga()">
+        </div>
+
+        <div class="filter-group">
+          <select id="filter-warga-dusun" onchange="renderTableWarga()">
+            <option value="">Semua Dusun / Blok</option>
+            <option value="Dusun Manis">Dusun Manis</option>
+            <option value="Dusun Puhun">Dusun Puhun</option>
+            <option value="Dusun Wage">Dusun Wage</option>
+            <option value="Dusun Kliwon">Dusun Kliwon</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>NIK (16 Digit)</th>
+              <th>No. KK</th>
+              <th>Nama Lengkap</th>
+              <th>L/P</th>
+              <th>TTL</th>
+              <th>Pekerjaan</th>
+              <th>Alamat & Dusun</th>
+              <th style="text-align: center;">Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="table-warga-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>

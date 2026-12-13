@@ -1,0 +1,30 @@
+<!-- html/modals/modal-tolak-surat.html - Dialog Catatan Koreksi & Penolakan -->
+<div id="modal-tolak-surat" class="modal-overlay">
+  <div class="modal-dialog" style="max-width: 520px;">
+    <div class="modal-header">
+      <h3 style="color: var(--danger);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+        Alasan Penolakan Draf Surat
+      </h3>
+      <button type="button" class="btn-close-modal" onclick="closeModal('modal-tolak-surat')">&times;</button>
+    </div>
+
+    <form id="form-tolak-surat" onsubmit="handleConfirmTolakSurat(event)">
+      <input type="hidden" id="tolak-surat-id">
+      <div class="modal-body">
+        <p style="font-size: 0.88rem; color: var(--slate-600); margin-bottom: 12px;">
+          Berikan catatan koreksi atau alasan penolakan naskah dinas ini kepada petugas pembuat surat:
+        </p>
+        <div class="form-group">
+          <label for="tolak-catatan">Catatan / Alasan Penolakan <span class="required">*</span></label>
+          <textarea id="tolak-catatan" class="form-control" rows="4" required placeholder="Contoh: Berkas persyaratan belum lengkap / NIK pemohon salah / data domisili tidak cocok..."></textarea>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="closeModal('modal-tolak-surat')">Batal</button>
+        <button type="submit" class="btn btn-danger">Tolak Draf Surat</button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,56 @@
+<!-- html/modals/modal-jenis-surat.html - Dialog Tambah / Ubah Jenis Surat -->
+<div id="modal-jenis-surat" class="modal-overlay">
+  <div class="modal-dialog" style="max-width: 560px;">
+    <div class="modal-header">
+      <h3 id="modal-jenis-surat-title">Jenis Surat Pelayanan</h3>
+      <button type="button" class="btn-close-modal" onclick="closeModal('modal-jenis-surat')">&times;</button>
+    </div>
+
+    <form id="form-jenis-surat" onsubmit="handleSimpanJenisSurat(event)">
+      <input type="hidden" id="jenis-surat-edit-id">
+      <div class="modal-body">
+        <div class="form-grid">
+          <div class="col-6">
+            <div class="form-group">
+              <label for="jenis-kode">Kode Klasifikasi <span class="required">*</span></label>
+              <input type="text" id="jenis-kode" class="form-control" placeholder="Contoh: 400.9" required>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="form-group">
+              <label for="jenis-singkatan">Singkatan / Akronim <span class="required">*</span></label>
+              <input type="text" id="jenis-singkatan" class="form-control" placeholder="Contoh: SKU" required>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="form-group">
+              <label for="jenis-nama">Nama Lengkap Surat <span class="required">*</span></label>
+              <input type="text" id="jenis-nama" class="form-control" placeholder="Contoh: Surat Keterangan Usaha" required>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="form-group">
+              <label for="jenis-deskripsi">Deskripsi Fungsi Surat</label>
+              <input type="text" id="jenis-deskripsi" class="form-control" placeholder="Penjelasan singkat penggunaan surat...">
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="form-group">
+              <label for="jenis-keperluan-default">Keperluan Bawaan (Default)</label>
+              <input type="text" id="jenis-keperluan-default" class="form-control" placeholder="Contoh: Persyaratan Pengajuan KUR BRI">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="closeModal('modal-jenis-surat')">Batal</button>
+        <button type="submit" class="btn btn-primary">Simpan Jenis Surat</button>
+      </div>
+    </form>
+  </div>
+</div>

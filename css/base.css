@@ -1,0 +1,69 @@
+/**
+ * css/base.css - Reset & Tata Letak Dasar Halaman
+ * Sistem Pelayanan Surat Desa Sindangjawa
+ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: #f3f4f6;
+  color: var(--slate-800);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Kontainer Utama Aplikasi */
+.app-main {
+  flex: 1;
+  max-width: 1400px;
+  width: 100%;
+  margin: 20px auto 40px auto;
+  padding: 0 18px;
+}
+
+/* Transisi Seksi Tampilan (View) */
+.view-section {
+  display: none;
+  animation: fadeIn 0.22s ease-in-out;
+}
+
+.view-section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer Aplikasi */
+.app-footer {
+  background: var(--white);
+  border-top: 1px solid var(--slate-200);
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--slate-500);
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-credits {
+  font-weight: 500;
+}
