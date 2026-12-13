@@ -145,5 +145,3 @@ Lalu buka peramban web dan kunjungi: [http://localhost:8080](http://localhost:80
 
 ### Cara 3: Menggunakan VS Code
 Buka folder proyek di Visual Studio Code, klik kanan file `index.html`, lalu pilih **Open with Live Server**.
-#   s i s t e m - p e l a y a n a n - s u r a t - d e s a  
- 
